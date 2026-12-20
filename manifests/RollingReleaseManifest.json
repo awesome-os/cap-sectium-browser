@@ -1,0 +1,392 @@
+{
+  "schema": "sectium-baseline-v1",
+  "baseline_tag": "v0.6.1-baseline",
+  "previous_tag": "v0.6.0-baseline",
+  "generated_at": "2026-11-26T08:13:13.376Z",
+  "brand": {
+    "product_name": "Sectium Browser",
+    "mascot": "Lumi White Dragon",
+    "replaces_chromium_appearance": true,
+    "icon_file": "lumi-white-dragon.ico",
+    "brand_pack": "lumi-white-dragon-brand-pack.tar.gz",
+    "overlay_file": "chromium-brand-overlay.json"
+  },
+  "chromium_baseline": {
+    "milestone": "160.0.8184.0",
+    "channel": "Canary",
+    "branch_position": 1754429,
+    "v8_version": "16.0.88+ (0239d7c3d8e3)",
+    "canary_hashes": {
+      "chromium": "2ff9074e1ccf3cf8557b3ebe4158cea0e832b175",
+      "v8": "0239d7c3d8e3c16f136fc238f4ff028dfa42f0eb",
+      "skia": "e84ecd98d9f2273b6cc9a0c0c962fdcceda733b7",
+      "dawn": "5c82d7ed2d7bd0070be3e1703055d49a5a05a949",
+      "angle": "a35430f259e8e277253c99cfcb5a0bf9226cdfe5"
+    },
+    "is_component_build": true,
+    "build_with_tflite_lib": false
+  },
+  "abi": {
+    "control_plane": "B8G_ABI_MAGIC_V3",
+    "display": "B8G_DISPLAY_V1",
+    "arena": "B8G_ARENA_V1"
+  },
+  "components": [
+    {
+      "filename": "01-browser-split-shell.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 295936,
+      "sha256": "2d84eba0c002ba329d19e672889f22617595a1aad2a37eef0626f2145114ee95",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/01-browser-split-shell.exe"
+    },
+    {
+      "filename": "02-ide-workbench-shell.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 297472,
+      "sha256": "f60ed1b7be3cba5a4dba80c7c1d5f929bf7647c465eb608df88b1761215e6ce4",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/02-ide-workbench-shell.exe"
+    },
+    {
+      "filename": "03-tiling-wm-shell.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 287744,
+      "sha256": "6e80201488017863ca368b5c9f147f79e24a1306e09b8c512ea89b67dda8f7e7",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/03-tiling-wm-shell.exe"
+    },
+    {
+      "filename": "04-command-palette-launcher.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 294400,
+      "sha256": "b4d68a13286a6bff61d839a3ff605aef6b764abb9dd2419bda2717dcc154df84",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/04-command-palette-launcher.exe"
+    },
+    {
+      "filename": "05-multi-agent-world-shell.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 295424,
+      "sha256": "be1c308ce489e292e35c8026421d0baec7df49b5ed396a573ab07444ea2df6cb",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/05-multi-agent-world-shell.exe"
+    },
+    {
+      "filename": "06-node-graph-studio-shell.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 291840,
+      "sha256": "7c08cb2abba194555856d70b749da54540ecfb17f3126c052edcb626eb30d427",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/06-node-graph-studio-shell.exe"
+    },
+    {
+      "filename": "07-docking-dashboard-shell.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 295936,
+      "sha256": "3b23007f6c541f7c316d195deec29cacb65fde3f3270b9876e3a5eede1f9eeef",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/07-docking-dashboard-shell.exe"
+    },
+    {
+      "filename": "08-tray-popover-widget-shell.exe",
+      "role": "shell",
+      "source_repo": "awesome-os/sectium-display",
+      "source_tag": "v0.4.0",
+      "bytes": 284672,
+      "sha256": "4f2bc3776634801d031f99d1abf73d88292d96e15ee0794559ba7f8728476d37",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/08-tray-popover-widget-shell.exe"
+    },
+    {
+      "filename": "args-linux-x64.gn",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 882,
+      "sha256": "dc42f7cb5425fbf89fdb80fb1dd1442386705446f3022230a7ca10ed9cd6a80d",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/args-linux-x64.gn"
+    },
+    {
+      "filename": "args-win64.gn",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 781,
+      "sha256": "56ac6e2d621593811f7907f9d31ecb7c454852b4f3bdaba69a1fb71b18decbbf",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/args-win64.gn"
+    },
+    {
+      "filename": "b8g-ghost-sdk.tar.gz",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 13081,
+      "sha256": "cfc0c2de22352f24104e9b8c104a771202ed780b6b84fae960aec51ecd83b633",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/b8g-ghost-sdk.tar.gz"
+    },
+    {
+      "filename": "b8g-shim-linux-arm64",
+      "role": "shim",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 44984,
+      "sha256": "646ad8a435189db06c7e24a1417117d730fb10a8ae16d016c80292d47fa510ad",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/b8g-shim-linux-arm64"
+    },
+    {
+      "filename": "b8g-shim-linux-x64",
+      "role": "shim",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 38024,
+      "sha256": "d7d701ea8ebc16595b92eaa321332033ce17f4fe45d9453431dcfef3dee14544",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/b8g-shim-linux-x64"
+    },
+    {
+      "filename": "b8g-shim-macos-arm64",
+      "role": "shim",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 52040,
+      "sha256": "aa2fc945ab2d1f80263edba55dd183419a2114826a99cadcc9d5209df06ec879",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/b8g-shim-macos-arm64"
+    },
+    {
+      "filename": "b8g-shim.exe",
+      "role": "shim",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 29696,
+      "sha256": "4e916c764be73cbaf50f04c518c74b05451efe91d1d9c6804207702b5f7b5748",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/b8g-shim.exe"
+    },
+    {
+      "filename": "bun-neon-v8.exe",
+      "role": "runtime",
+      "source_repo": "awesome-os/sectium-distributions",
+      "source_tag": "v0.4.0-components",
+      "bytes": 71168,
+      "sha256": "0c90fea2ce8bae2a75303e4a77246ee5498dbbcb8f87ba12ccef8300fa01b195",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/bun-neon-v8.exe"
+    },
+    {
+      "filename": "chromium-brand-overlay.json",
+      "role": "brand",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 2045,
+      "sha256": "628b3dd4f087d4b315ae79e2633a84fb95706dea069f74df06f5d8444520d223",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/chromium-brand-overlay.json"
+    },
+    {
+      "filename": "ghost-5os-manifest.json",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 5703,
+      "sha256": "6bf095c2b66ff3901a8dab60b95106b65bef8c3f06cb5fbb6d1fcc6421dbb6c4",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/ghost-5os-manifest.json"
+    },
+    {
+      "filename": "ghost-shards-manifest.json",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 6503,
+      "sha256": "9ff98ea8a67467ffc2aae75968e616223a76f38dee7c4b52c16edbada6d9fce1",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/ghost-shards-manifest.json"
+    },
+    {
+      "filename": "ghost-toolchains-manifest.json",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 3613,
+      "sha256": "bf95c2532c83eac706523092be9d39ec8c218eb289995253ae9096faf895e012",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/ghost-toolchains-manifest.json"
+    },
+    {
+      "filename": "ghost_sectium_display-linux-arm64.so",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 10696,
+      "sha256": "c36c57c28141438cd2e6b8133c2b56c80185e487662cad899e1d1be073497c08",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/ghost_sectium_display-linux-arm64.so"
+    },
+    {
+      "filename": "ghost_sectium_display-linux-x64.so",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 10664,
+      "sha256": "ac6c61bf7f3fc019de41ac8e797b142c22329f24c9ffc0d29987cce2c9e11d7f",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/ghost_sectium_display-linux-x64.so"
+    },
+    {
+      "filename": "ghost_sectium_display-macos-arm64.dylib",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 53656,
+      "sha256": "48b4c64e4e3c029dc543594e9347bfbd5dfd9f923682fd6462644fd7b2bce71c",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/ghost_sectium_display-macos-arm64.dylib"
+    },
+    {
+      "filename": "ghost_sectium_display.dll",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 24064,
+      "sha256": "fd49e165293174e774f3bb936213c3d7ffda9eaeb7514f8c2d22360ecac4b854",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/ghost_sectium_display.dll"
+    },
+    {
+      "filename": "libsectium_display-linux-arm64.so",
+      "role": "display",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 20848,
+      "sha256": "c3c71874045b6a8babbcae78cc57b0f45b10a4b01d8f0f2dd7f5cc6a85d27f27",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/libsectium_display-linux-arm64.so"
+    },
+    {
+      "filename": "libsectium_display-linux-x64.so",
+      "role": "display",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 22952,
+      "sha256": "79b3427b1634cb6cb72a0481baae4b900d0d5b3ccbc82caffb286796eb2c32a3",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/libsectium_display-linux-x64.so"
+    },
+    {
+      "filename": "libsectium_display-macos-arm64.dylib",
+      "role": "display",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 51496,
+      "sha256": "8ed596430b5b2c67477abe5e55901ef1a54773b7180165a00564dc25c0dcdb1a",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/libsectium_display-macos-arm64.dylib"
+    },
+    {
+      "filename": "libsectium_display.dll",
+      "role": "display",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 176640,
+      "sha256": "50badeec9a1882ea6997b327f207bc91366561c5e3bff56572cfb1e7fc85b923",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/libsectium_display.dll"
+    },
+    {
+      "filename": "libsectium_display.pdb",
+      "role": "display",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 983040,
+      "sha256": "a6265010de2f5715c4f2fe066a7a398a9c93db3d3eb3537e8726945cc9ad5232",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/libsectium_display.pdb"
+    },
+    {
+      "filename": "libsectium_display.wasm",
+      "role": "display",
+      "source_repo": "awesome-os/holo-compiler",
+      "source_tag": "v0.5.0-gravity",
+      "bytes": 16570,
+      "sha256": "ae487c4671646a7b79b4365d222a2dda71177e3f668580a5f6c9d0476d5b6477",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/libsectium_display.wasm"
+    },
+    {
+      "filename": "lumi-white-dragon-brand-pack.tar.gz",
+      "role": "brand",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 168428,
+      "sha256": "395358938ad5e4554337779183bf3e2d8e4d1ec8ddabd6176bb68b638003827b",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/lumi-white-dragon-brand-pack.tar.gz"
+    },
+    {
+      "filename": "lumi-white-dragon.ico",
+      "role": "brand",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 90500,
+      "sha256": "0ef951f1f9904563e5b7619336390cd163a8a7c6b4f103b35de3fe2de073d943",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/lumi-white-dragon.ico"
+    },
+    {
+      "filename": "sectium-shell-win64.b8p",
+      "role": "substrate",
+      "source_repo": "awesome-os/sectium-distributions",
+      "source_tag": "v0.4.0-components",
+      "bytes": 23913227,
+      "sha256": "7c820b6b557a4366358a3bcdf4c8ec4873061ceb249780af81962744f8bb611f",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/sectium-shell-win64.b8p"
+    },
+    {
+      "filename": "v8-include-eaf3708a.tar.gz",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 310489,
+      "sha256": "5df70d97db94eb9163b8baa26fc35d53a355140405281f4bb9c82315c9adc1c1",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/v8-include-eaf3708a.tar.gz"
+    },
+    {
+      "filename": "v8-shared-linux-x64.tar.gz",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 19728998,
+      "sha256": "39b0d6a4493285b6928b7f131d52adffd5973c32c0c57ff4d41d8dce4986dd95",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/v8-shared-linux-x64.tar.gz"
+    },
+    {
+      "filename": "v8-shared-macos-arm64.tar.gz",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 16420455,
+      "sha256": "db54ec797f28f4d5a93c54a28291edf9723eeb8c8e9013e0954e3691ecf99e5a",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/v8-shared-macos-arm64.tar.gz"
+    },
+    {
+      "filename": "v8-shared-win64.b8p",
+      "role": "substrate",
+      "source_repo": "awesome-os/sectium-distributions",
+      "source_tag": "v0.4.0-components",
+      "bytes": 42821724,
+      "sha256": "8027458c5b7f730e47bbfff581e6454f2c54e598be80fc51c171e5df20b5b554",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/v8-shared-win64.b8p"
+    },
+    {
+      "filename": "v8-shared-win64.zip",
+      "role": "profile",
+      "source_repo": "awesome-os/sectium-browser",
+      "source_tag": "v0.6.1-baseline",
+      "bytes": 25210844,
+      "sha256": "1be3760e89a4b04b03aadb8a5071febf1fdcebc80bbe97f4c519cae8118364cb",
+      "download_url": "https://github.com/awesome-os/sectium-browser/releases/download/v0.6.1-baseline/v8-shared-win64.zip"
+    }
+  ],
+  "downstream_contract": {
+    "v8_shared_pack": "v8-shared-win64.b8p",
+    "display_abi_lib": "libsectium_display.dll",
+    "native_shim": "b8g-shim.exe",
+    "runtime_binary": "bun-neon-v8.exe",
+    "ghost_registry": {
+      "schema": "b8g-ghost-registry-v1",
+      "cas_layout": "v11/files/<sha512[:2]>/<sha512>",
+      "ghost_release_repo": "awesome-os/holo-v11",
+      "shards_manifest": "ghost-shards-manifest.json",
+      "unified_index": "ghost-index.json",
+      "max_version_lock": "https://github.com/awesome-os/t2linux-baseline/blob/main/catalog/max-version-lock.json"
+    }
+  }
+}

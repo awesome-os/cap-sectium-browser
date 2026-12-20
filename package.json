@@ -1,0 +1,16 @@
+{
+  "name": "@awesome-os/cap-sectium-browser",
+  "version": "0.0.0-t776be93c.27ad4658.19f67fea.0",
+  "type": "module",
+  "description": "Awesome-OS Sectium Browser Capability — Lumi TypeScript shell entrypoint + //content-only Chromium bridge",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/sectium-browser.test.mts shell/virtual-frame-shell.test.mts app/search/atlaskv-search.test.mts",
+    "build:pages": "node scripts/build-pages.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "BSD-3-Clause"
+}
