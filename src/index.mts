@@ -237,6 +237,7 @@ ${lumiUri ? `<link rel="icon" type="image/svg+xml" href="${lumiUri}" />` : ''}
 </style>
 </head>
 <body>
+<awesome-os-nav active="download" src="https://awesome-os.github.io/nav.json"></awesome-os-nav>
 <header class="bar">
   <button id="btn-sidebar" class="btn active" title="Toggle Vertical Tab Sidebar">◧</button>
   <button id="btn-newtab" class="btn" title="New Lumi Tab">＋</button>
@@ -432,6 +433,7 @@ document.getElementById('device-pill').onclick = () => {
 
 render();
 </script>
+<script src="https://awesome-os.github.io/nav.js" defer></script>
 </body>
 </html>
 `;
